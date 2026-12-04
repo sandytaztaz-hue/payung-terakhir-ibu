@@ -9,13 +9,13 @@ import { join } from "node:path";
 
 const STORY = `Payung Terakhir Ibu
 
-Di ujung gang, Pak Darno menambal payung rusak. Setiap payung yang ia perbaiki menyimpan satu kenangan hujan pemiliknya, dan ia tak pernah membukanya sendirian.
+Di ujung gang sempit, di bawah terpal biru yang menetes, Pak Darno menambal payung rusak. Setiap payung yang ia perbaiki menyimpan satu kenangan hujan pemiliknya, dan ia tak pernah membukanya sendirian — kenangan orang lain terlalu berat ditanggung satu orang.
 
-Suatu sore, Nara, tujuh tahun, datang membawa payung kuning ibunya yang patah. 'Ibu bilang, kalau payung ini diperbaiki, hujan akan membawanya pulang,' bisiknya.
+Suatu sore, Nara, tujuh tahun, datang dengan sepatu basah, membawa payung kuning ibunya yang patah di satu rusuknya. 'Ibu bilang, kalau payung ini diperbaiki, hujan akan membawanya pulang,' bisiknya, jemarinya menggenggam gagang yang sudah licin.
 
-Pak Darno membuka payung itu perlahan. Dari dalamnya jatuh tetes hujan yang tak pernah kering, dan di antara tetes itu terdengar suara Ibu menyanyikan lagu pengantar tidur.
+Pak Darno membuka payung itu perlahan. Dari dalamnya jatuh tetes hujan yang tak pernah kering — hujan sore terakhir Ibu menjemput Nara dari sekolah — dan di antara tetes itu terdengar suara Ibu menyanyikan lagu pengantar tidur, pelan seperti dulu.
 
-Nara tersenyum sambil menangis. Di luar, langit yang tadinya mendung perlahan cerah, dan untuk pertama kalinya sejak Ibu pergi, Nara pulang tanpa berlari dari hujan.`;
+Nara tersenyum sambil menangis. Di luar, langit yang tadinya mendung perlahan cerah, dan untuk pertama kalinya sejak Ibu pergi, Nara pulang tanpa berlari dari hujan, payung kuning itu terbuka di atas kepalanya.`;
 
 // Enforce the competition gate before writing anything.
 if (STORY.length < 1 || STORY.length > 1000) {
